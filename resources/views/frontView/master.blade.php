@@ -22,7 +22,7 @@
 <body>
 <!-- ##### Header Area Start ##### -->
 
-@include('FrontView.inc.header_bot')
+@include('frontView.inc.header_bot')
 
 <!-- ##### Header Area End ##### -->
 
@@ -51,7 +51,7 @@
 <!-- ##### Brands Area End ##### -->
 
 <!-- ##### Footer Area Start ##### -->
-@include('FrontView.inc.footer')
+@include('frontView.inc.footer')
 <!-- ##### Footer Area End ##### -->
 
 @yield('css_js')
